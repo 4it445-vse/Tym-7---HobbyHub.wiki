@@ -1,0 +1,1 @@
+Dodatečné informace na [Google Drive](https://drive.google.com/drive/u/0/folders/0B5lEpSm1yfAqV056ZFJuZU1TQjg)
