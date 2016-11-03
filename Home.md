@@ -47,5 +47,7 @@ s tím, že se předpokládá, že databázi, kterou jste uvedli máte v mysql v
 create database db;
 ```
 
+* Kvůli rozdílným prostředí (server, local) je potřeba rozlišovat parametry pro frontend (API_BASE_URL atd.), tyto parametry se dají vytvořit jednoduše tak, že se skopíruje ve složce frontend soubor parameters.js.example a přejmenuje se na parameters.js (do budoucna pokud se budou přidávat další parametry, tak by měli být v parameters.js.example souboru s hodnotami pro vývoj na lokále.
+
 
 
