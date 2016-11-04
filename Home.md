@@ -49,9 +49,9 @@ create database db;
 
 * Kvůli rozdílným prostředí (server, local) je potřeba rozlišovat parametry pro frontend (API_BASE_URL atd.), tyto parametry se dají vytvořit jednoduše tak, že se skopíruje ve složce frontend/src soubor parameters.js.example a přejmenuje se na parameters.js (do budoucna pokud se budou přidávat další parametry, tak by měli být v parameters.js.example souboru s hodnotami pro vývoj na lokále.
 
-#How to deploy
+#How to deploy project
 
-1. Na požadovaném serveru zavoláte příkaz, který stáhne přes git mastera projektu
+*  Na požadovaném serveru zavoláte příkaz, který stáhne přes **git** mastera projektu do požadované složky
 ```
 git clone <repo url> <clone location>
 ```
@@ -59,7 +59,7 @@ git clone <repo url> <clone location>
 git clone https://github.com/4it445-vse/Tym-7---HobbyHub.git slozka_projektu/
 ```
 
-2. Stačí postupovat podle návodu "How to install and use project" akorát je potřeba vytvořit lokální parametry s hodnotami, které odpovídají nastavení serveru (backend parametry pro databázi viz email od Heracka; parametry pro frontend API_BASE_URL = '/api/')
+*  Dále stačí postupovat podle návodu "How to install and use project" akorát je potřeba vytvořit lokální **parametry s hodnotami, které odpovídají nastavení serveru** (backend parametry pro databázi viz email od Heracka; parametry pro frontend API_BASE_URL = '/api/')
 
 
 
